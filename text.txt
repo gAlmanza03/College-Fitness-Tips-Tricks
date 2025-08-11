@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>College Fitness — Quick Wins for Busy Students</title>
+  <meta name="description" content="Simple workouts, cheap equipment, and quick nutrition hacks for busy college students.">
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 text-gray-900 antialiased">
+  <main class="max-w-3xl mx-auto p-6">
+    <header class="flex items-center justify-between">
+      <div>
+        <h1 class="text-2xl font-extrabold">College Fitness Hacks</h1>
+        <p class="mt-1 text-sm text-gray-600">Quick workouts, cheap equipment, and simple nutrition wins for busy students.</p>
+      </div>
+      <div class="text-right">
+        <a href="#offers" class="text-sm font-medium text-indigo-600">See offers</a>
+      </div>
+    </header>
+
+    <section class="mt-6 bg-white rounded-2xl shadow p-6">
+      <div class="flex gap-4 items-center">
+        <img src="https://images.unsplash.com/photo-1558611848-73f7eb4001d4?auto=format&fit=crop&w=200&q=60" alt="student workout" class="w-28 h-28 object-cover rounded-lg">
+        <div>
+          <h2 class="text-lg font-semibold">Get fit on a student schedule</h2>
+          <p class="mt-2 text-sm text-gray-600">15-min workouts, low-cost equipment, and nutrition hacks you can actually stick to.</p>
+          <div class="mt-4 flex gap-3">
+            <a href="https://www.digistore24.com/redir/283755/GeneralLink/" class="inline-block px-4 py-2 bg-indigo-600 text-white rounded-lg font-medium">Smoothie Diet Plan</a>
+            <a href="https://www.amazon.com/s?k=resistance+bands&tag=affiliatetag-20" class="inline-block px-4 py-2 border border-gray-200 rounded-lg text-gray-700">Resistance Bands</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="offers" class="mt-6">
+      <h2 class="text-lg font-semibold mb-3">My recommended tools</h2>
+
+      <div class="space-y-4">
+        <article class="bg-white p-4 rounded-lg shadow-sm flex gap-4 items-start">
+          <img class="w-16 h-16 object-cover rounded" src="https://images.unsplash.com/photo-1557800636-894a64c1696f?auto=format&fit=crop&w=160&q=60" alt="Smoothie Diet">
+          <div class="flex-1">
+            <h3 class="font-semibold">The Smoothie Diet</h3>
+            <p class="text-sm text-gray-600 mt-1">21-day weight loss program with quick, healthy smoothie recipes. Perfect for busy mornings.</p>
+            <div class="mt-3 flex gap-3">
+              <a href="https://www.digistore24.com/redir/283755/GeneralLink/" class="px-3 py-2 bg-indigo-600 text-white rounded-md text-sm">Get the plan</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="bg-white p-4 rounded-lg shadow-sm flex gap-4 items-start">
+          <img class="w-16 h-16 object-cover rounded" src="https://images.unsplash.com/photo-1605296867304-46d5465a13f1?auto=format&fit=crop&w=160&q=60" alt="Resistance bands">
+          <div class="flex-1">
+            <h3 class="font-semibold">Amazon Resistance Bands</h3>
+            <p class="text-sm text-gray-600 mt-1">Portable, affordable, and effective. Perfect for dorm or travel workouts.</p>
+            <div class="mt-3 flex gap-3">
+              <a href="https://www.amazon.com/s?k=resistance+bands&tag=affiliatetag-20" class="px-3 py-2 bg-emerald-600 text-white rounded-md text-sm">Shop now</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="mt-6 bg-white p-6 rounded-2xl shadow text-center">
+      <h2 class="text-lg font-semibold">Free 7-day plan</h2>
+      <p class="text-sm text-gray-600 mt-2">Drop your email and I’ll send you a 15-min/day plan + shopping list.</p>
+      <form action="https://formspree.io/f/your-form-id" method="POST" class="mt-4 flex flex-col sm:flex-row gap-3 justify-center">
+        <input name="email" type="email" placeholder="you@school.edu" required class="w-full sm:w-auto px-4 py-2 rounded-md border" />
+        <button type="submit" class="px-4 py-2 bg-indigo-600 text-white rounded-md">Send me the plan</button>
+      </form>
+      <p class="text-xs text-gray-400 mt-3">No spam. Unsubscribe anytime.</p>
+    </section>
+
+    <footer class="mt-6 text-center text-xs text-gray-500">
+      <p>Made for busy students • Replace affiliate tags with your own before going live.</p>
+    </footer>
+  </main>
+</body>
+</html>
